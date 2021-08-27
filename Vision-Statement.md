@@ -1,3 +1,1 @@
-## Vision Statement
-
 For members of the KU community who want to conduct public surveys and polls, and who may wish to specify starting/ending dates for the survey or poll, our product is an simply web application that provides ability to submit a choice on poll items, and view or modify one’s choice any time during the polling period. Our product provides a simplified mechanism for creating polls, and allows everyone to see the results of a poll or survey.
