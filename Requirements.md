@@ -1,5 +1,3 @@
-## Requirement
-
 1. The product can be used to construct surveys and polls. 
 2. The product has the ability to set a precise starting/ending date. 
 3. The product should be able to allow users to vote on poll items. 
