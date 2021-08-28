@@ -12,15 +12,12 @@ Google Forms is clumsy and a returning visitor cannot see his previously submitt
 
 SurveyMonkey has limits on free forms, including the number of survey items and number of responses.
 
-——-
-
 # Vision 
 
 For members of the KU community who want to conduct public surveys and polls, and who may wish to specify starting/ending dates for the survey or poll, our product is an simply web application that provides ability to submit a choice on poll items, and view or modify one’s choice any time during the polling period. 
 
 Our product provides a simplified mechanism for creating polls, and allows everyone to see the results of a poll or survey.
 
-——-
 
 # Additional Detail
 
@@ -28,7 +25,7 @@ The opening and closing dates for each poll/survey question are optional.
 
 A question is not visible to web visiters before the opening date, and voting or modifying an existing vote is not allowed after the closing date, but the poll/survey and results can be viewed after the closing date.
 
-———
+
 # Alternative Solutions
 
 There are other free web-based applications for conducting polls and surveys. Two such products are:
