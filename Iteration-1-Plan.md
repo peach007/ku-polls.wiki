@@ -1,8 +1,7 @@
 ## Goal
-A working app to displays poll questions, allow a visitor to se
+A working web app that displays poll questions, allow visitors to select their options from a list of polls, and submits them when the polls appear, with all submissions being recorded. Visitors can see the results of the polls after the ending date of the polls.
 
-
-##Features
+## Features
 
 1.
 2.
@@ -14,7 +13,8 @@ A working app to displays poll questions, allow a visitor to se
 
 1. All feature have been implemented and perform as described above.
 2. All navigate link work correctly.
-3.
+3. Application passes all unit tests.
+4. All code commited to GIthub on the "iteration1" branch and merged into "master"
 
 
 
