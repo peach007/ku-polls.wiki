@@ -3,7 +3,7 @@ A working web app that displays poll questions, allow visitors to select their o
 
 ## Features
 
-1. 
+1. Displays a page showing text
 2.
 3.
 
