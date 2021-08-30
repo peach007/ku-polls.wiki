@@ -3,7 +3,7 @@ A working web app that displays poll questions, allow visitors to select their o
 
 ## Features
 
-1.
+1. 
 2.
 3.
 
@@ -14,7 +14,9 @@ A working web app that displays poll questions, allow visitors to select their o
 1. All feature have been implemented and perform as described above.
 2. All navigate link work correctly.
 3. Application passes all unit tests.
-4. All code commited to GIthub on the "iteration1" branch and merged into "master"
+4. All code commited to Github on the "iteration1" branch and merged into "master"
+
+
 
 
 
