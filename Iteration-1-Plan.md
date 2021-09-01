@@ -3,9 +3,12 @@ A working web app that displays poll questions, allow visitors to select their o
 
 ## Features
 
-1. Displays a page showing text
-2.
-3.
+1. A page showing the poll questions.
+2. A page admin site to create the poll question and setting starting and ending date of the poll question.
+3. The poll questions will display after starting date.
+4. Each poll questions have vote to submitted it and vote will be record.
+5. After finished the vote visitor can see the results.
+
 
 
 
@@ -14,7 +17,7 @@ A working web app that displays poll questions, allow visitors to select their o
 1. All feature have been implemented and perform as described above.
 2. All navigate link work correctly.
 3. Application passes all unit tests.
-4. All code commited to Github on the "iteration1" branch and merged into "master"
+4. All code commited to Github on the "iteration1" branch and merged into "main"
 
 
 
