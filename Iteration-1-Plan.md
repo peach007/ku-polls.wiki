@@ -6,7 +6,7 @@ A working web app that displays poll questions, allow visitors to select their o
 1. A page showing the poll questions.
 2. A page admin site to create the poll question and setting starting and ending date of the poll question.
 3. The poll questions will display after starting date.
-4. Each poll questions have vote to submitted it and vote will be record.
+4. Each poll questions have choices and button "vote" to submitted it then vote will be record.
 5. After finished the vote visitor can see the results.
 
 
