@@ -1,12 +1,14 @@
 ## Goal
-A working web app that will publish poll questions if the current date is on or after the question's publication date, and close poll questions after the voting period has ended. If voting is currently permitted, this working web app should allow visitors to vote but if voting not permitted it will redirect visitors to the polls index pages, and provide error messages.
+The poll questions will not appear until published date and close after ending period of the poll questions. Improve web working app navigation, externalize configuration data.
 
 ## Features
 
 1. Poll questions that appear after the question's published date. 
 2. The poll questions will be closed after the voting period has ended. 
 3. If voting is currently permitted for each topic, visitors can vote on poll questions. 
-4. If visitors try to access to the poll details pages that not permitted, the web app will redirect them to the poll index pages and display an error message.
+4. If visitors try to access to the poll details pages that not allowed, the web app will redirect them to the poll index pages and display an error message.
+5. On poll index page have “vote” and “result” links for each question and only displays “vote” link for a poll voting is allowed.
+6. On poll detail page and voting result page have “Back to List of Polls” link.
 
 
 
